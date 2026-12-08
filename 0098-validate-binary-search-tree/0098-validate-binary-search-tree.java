@@ -13,17 +13,37 @@
  *     }
  * }
  */
-class Solution {
-    boolean helper(TreeNode root, long min, long max){
-        if(root==null){
-            return true;
-        }
-        if(root.val<=min||root.val>=max){
-            return false;
-        }
-        return helper(root.left, min, root.val)&&helper(root.right, root.val, max);
+ class pair {
+    Long max;
+    Long min;
+    pair(Long max,Long min){
+        this.max = max;
+        this.min= min;
     }
+}
+
+class Solution {
+    boolean flag = true;
+
     public boolean isValidBST(TreeNode root) {
-        return helper(root, Long.MIN_VALUE, Long.MAX_VALUE);
+        flag = true;
+        minMax(root);
+        return flag;
+    }
+
+    pair minMax(TreeNode root){
+        if(root == null){
+            return new pair(Long.MIN_VALUE,Long.MAX_VALUE);
+        }
+        pair lst = minMax(root.left);
+        pair rst = minMax(root.right);
+        Long max= Math.max(root.val,Math.max(lst.max,rst.max));
+        Long min= Math.min(root.val,Math.min(lst.min,rst.min));
+
+        if(lst.max >= root.val || rst.min <= root.val){
+            flag = false;
+        }
+        return new pair(max,min);
+        
     }
 }
