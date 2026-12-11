@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0543-diameter-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Binary Tree
 |  |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -348,4 +350,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 <!---LeetCode Topics End-->
