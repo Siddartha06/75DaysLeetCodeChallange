@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1652-defuse-the-bomb](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1652-defuse-the-bomb) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 ## Memoization
 |  |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0543-diameter-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Binary Tree
 |  |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -357,4 +361,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
+## Union-Find
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
