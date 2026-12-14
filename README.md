@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0118-pascals-triangle) |
+| [0136-single-number](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0169-majority-element) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0222-count-complete-tree-nodes) |
 ## Tree
 |  |
