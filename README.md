@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0542-01-matrix) |
 | [0622-design-circular-queue](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0704-binary-search) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0542-01-matrix) |
 ## Data Stream
 |  |
 | ------- |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0048-rotate-image) |
 | [0130-surrounded-regions](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0130-surrounded-regions) |
 | [0463-island-perimeter](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0994-rotting-oranges) |
@@ -345,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0226-invert-binary-tree) |
 | [0463-island-perimeter](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0463-island-perimeter) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0542-01-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0994-rotting-oranges) |
