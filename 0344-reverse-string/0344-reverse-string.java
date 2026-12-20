@@ -1,15 +1,14 @@
 class Solution {
     public void reverseString(char[] s) {
-        int l = 0;
-        int r = s.length-1;
-        while (l < r){
-            char temp = s[l];
-            s[l]= s[r];
-            s[r]= temp;
-            l++;
-            r--;
-
+        StringBuilder sb = new StringBuilder();
+        for(int i =0;i<s.length;i++){
+            sb.append(s[i]);
         }
-        
+        sb.reverse();
+        String sh = sb.toString();
+        for(int i =sh.length()-1;i>=0;i--){
+           s[i] = sh.charAt(i);
+       
+        }
     }
 }
