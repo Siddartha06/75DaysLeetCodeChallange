@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0542-01-matrix) |
+| [0561-array-partition](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0561-array-partition) |
 | [0622-design-circular-queue](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0704-binary-search) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0912-sort-an-array) |
 ## Backtracking
 |  |
@@ -419,4 +422,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
