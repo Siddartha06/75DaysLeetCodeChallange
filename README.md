@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0387-first-unique-character-in-a-string) |
+| [0412-fizz-buzz](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0709-to-lower-case) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1544-make-the-string-great) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0867-transpose-matrix) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2073-time-needed-to-buy-tickets) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0189-rotate-array) |
+| [0412-fizz-buzz](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0509-fibonacci-number) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Sorting
