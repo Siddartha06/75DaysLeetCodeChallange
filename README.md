@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0709-to-lower-case) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1544-make-the-string-great) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Stack
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1652-defuse-the-bomb](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1652-defuse-the-bomb) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2073-time-needed-to-buy-tickets) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0387-first-unique-character-in-a-string) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0387-first-unique-character-in-a-string) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -270,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0222-count-complete-tree-nodes) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Tree
 |  |
 | ------- |
