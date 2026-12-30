@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0709-to-lower-case) |
+| [1002-find-common-characters](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1002-find-common-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1544-make-the-string-great) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0994-rotting-oranges) |
+| [1002-find-common-characters](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1002-find-common-characters) |
 | [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1652-defuse-the-bomb](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1652-defuse-the-bomb) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0387-first-unique-character-in-a-string) |
+| [1002-find-common-characters](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1002-find-common-characters) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2395-find-subarrays-with-equal-sum) |
