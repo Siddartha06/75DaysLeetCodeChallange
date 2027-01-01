@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Two Pointers
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0543-diameter-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0733-flood-fill](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 | [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0542-01-matrix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0994-rotting-oranges) |
@@ -409,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0210-course-schedule-ii) |
+| [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -459,4 +463,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0014-longest-common-prefix) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
