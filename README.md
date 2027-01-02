@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1002-find-common-characters) |
 | [1020-number-of-enclaves](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1020-number-of-enclaves) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1514-path-with-maximum-probability](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1514-path-with-maximum-probability) |
 | [1652-defuse-the-bomb](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1652-defuse-the-bomb) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1514-path-with-maximum-probability](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1514-path-with-maximum-probability) |
 ## Two Pointers
 |  |
 | ------- |
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0841-keys-and-rooms) |
+| [1514-path-with-maximum-probability](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1514-path-with-maximum-probability) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Union-Find
 |  |
@@ -470,10 +473,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1514-path-with-maximum-probability) |
 ## Interactive
 |  |
 | ------- |
