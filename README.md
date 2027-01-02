@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1544-make-the-string-great) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1796-second-largest-digit-in-a-string) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Stack
 |  |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/0387-first-unique-character-in-a-string) |
 | [1002-find-common-characters](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1002-find-common-characters) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/1796-second-largest-digit-in-a-string) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Siddartha06/75DaysLeetCodeChallange/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
